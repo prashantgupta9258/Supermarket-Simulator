@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.local
+*.tsbuildinfo
+.env*
+!.env.example
